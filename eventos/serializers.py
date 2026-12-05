@@ -19,7 +19,7 @@ class InscripcionSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Inscripcion
-        fields = ['id', 'evento', 'nombre', 'evento_nombre', 'correo', 'cantidad', 'creada']
+        fields = ['id', 'evento', 'nombre', 'correo', 'cantidad', 'creada']
 
     def validate_cantidad(self, valor):
         if valor < 1 or valor > 10:
