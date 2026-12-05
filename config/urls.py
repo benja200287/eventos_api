@@ -22,7 +22,7 @@ from eventos.api import EventoViewSet, InscripcionViewSet
 
 router = DefaultRouter()
 router.register('eventos', EventoViewSet)
-router.register('inscripciones', InscripcionViewSet)
+router.register('inscripciones', InscripcionViewSet, basename='inscripcion')
 
 urlpatterns = [
     path('admin/', admin.site.urls),
