@@ -24,6 +24,7 @@ router = DefaultRouter()
 router.register('eventos', EventoViewSet)
 router.register('inscripciones', InscripcionViewSet, basename='inscripcion')
 
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/', include(router.urls)),
