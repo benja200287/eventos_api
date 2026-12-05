@@ -22,8 +22,8 @@ class InscripcionSerializer(serializers.ModelSerializer):
         fields = ['id', 'evento', 'nombre', 'correo', 'cantidad', 'creada']
 
     def validate_cantidad(self, valor):
-        if valor < 1 or valor > 10:
-            raise serializers.ValidationError("La cantidad debe estar entre 1 y 10.")
+        if valor < 1 or valor > 5:
+            raise serializers.ValidationError("La cantidad debe estar entre 1 y 5.")
         return valor
 
     def validate(self, datos):

@@ -9,3 +9,4 @@ class EventoViewSet(mixins.ListModelMixin, mixins.CreateModelMixin, viewsets.Gen
 class InscripcionViewSet(mixins.ListModelMixin, mixins.CreateModelMixin, viewsets.GenericViewSet):
     queryset = Inscripcion.objects.all()
     serializer_class = InscripcionSerializer
+
